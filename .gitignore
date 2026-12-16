@@ -5,7 +5,7 @@ __pycache__/
 *.egg-info/
 
 # Downloaded corpora and model checkpoints
-data/
+/data/
 *.pt
 
 # Runs other than the ones reported in the paper
