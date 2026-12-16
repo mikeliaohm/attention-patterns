@@ -1,0 +1,26 @@
+# 12-layer, ~38M-parameter model and training recipe on enwik8 that the reach-6144 configs extend.
+extends: base.yaml
+model:
+  type: full_attention
+  attention_backend: sdpa
+  n_layers: 12
+  d_model: 512
+  n_heads: 8
+  d_ff: 2048
+  dropout: 0.1
+  max_seq_len: 512
+data:
+  dir: data/charlm/enwik8
+  seq_len: 512
+  eval_stride: 256        # during training; use scripts/evaluate_lm.py --stride 64 for reported numbers
+  valid_chars: 1000000    # validation subset during training (full split in evaluate_lm.py)
+train:
+  batch_size: 32
+  lr: 5.0e-4
+  weight_decay: 0.1
+  warmup_steps: 2000
+  max_steps: 200000
+  grad_clip: 1.0
+  log_every: 100
+  eval_every: 5000
+  ckpt_every: 5000

@@ -1,0 +1,14 @@
+# Recall benchmark on enwik8, scored by scripts/evaluate_recall.py.
+name: enwik8_v1
+data_dir: data/charlm/enwik8
+split: test
+charset: bytes            # bytes | plain (lowercase letters and spaces, for text8)
+seed: 0
+samples: 200
+n_facts: 2                # qa1: facts in the planted block, each about a different person; one is asked about
+tasks: [qa1, repeat_random, repeat_link]
+shots: [0, 2, 8]          # demonstrations placed directly before the query, inside the distance
+distances: [64, 128, 256, 384, 512, 768, 1024, 1536, 2048, 3072, 4096, 5632]   # evidence end to first scored byte
+layouts:
+  - {name: end, total_len: 6144}     # every input is 6144 bytes and the query ends it; the needle moves
+  - {name: start, prefix_len: 256}   # the needle sits about 256 bytes in; the input grows with the distance

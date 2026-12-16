@@ -1,0 +1,29 @@
+{
+  "run_id": "enwik8_full_r6144_full",
+  "base_checkpoint": "results/final/enwik8_full_r6144/best.pt",
+  "model_type": "full_attention",
+  "mode": "full",
+  "model_overrides": {},
+  "steps": 10000,
+  "trainable_parameters": 37936128,
+  "parameters": 37936128,
+  "wall_clock_s": 2048.0953340029955,
+  "mean_step_s": 0.17023833605344407,
+  "peak_mem_gib": 3.7640466690063477,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.08333333333333333,
+      "repeat_link": 0.14333333333333334
+    },
+    "valid_lm_bpc": 1.104674351331497
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 1.0,
+      "repeat_random": 0.9733333333333333,
+      "repeat_link": 0.9899999999999999
+    },
+    "valid_lm_bpc": 1.1119587006802163
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "split": "test",
+  "checkpoint": "results/text8_full_r6144/best.pt",
+  "step": 102500,
+  "rows": [
+    {
+      "bpc": 1.2473311654227877,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 256,
+      "forward_tokens": 19975680,
+      "batch_size": 128,
+      "wall_clock_s": 41.13311250600964,
+      "forward_tokens_per_s": 485635.0220781739,
+      "scored_chars_per_s": 121408.7312082298,
+      "peak_mem_gib": 0.7487154006958008
+    },
+    {
+      "bpc": 1.2105501998735135,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 512,
+      "forward_tokens": 39951360,
+      "batch_size": 64,
+      "wall_clock_s": 82.00155533698853,
+      "forward_tokens_per_s": 487202.4662924789,
+      "scored_chars_per_s": 60900.296091669225,
+      "peak_mem_gib": 0.7487196922302246
+    },
+    {
+      "bpc": 1.1907875517063018,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 1024,
+      "forward_tokens": 79902720,
+      "batch_size": 32,
+      "wall_clock_s": 167.2150368989969,
+      "forward_tokens_per_s": 477844.1070958453,
+      "scored_chars_per_s": 29865.25071316692,
+      "peak_mem_gib": 0.7487311363220215
+    },
+    {
+      "bpc": 1.1792897818630292,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 2048,
+      "forward_tokens": 159805440,
+      "batch_size": 16,
+      "wall_clock_s": 349.488801924992,
+      "forward_tokens_per_s": 457254.8222426244,
+      "scored_chars_per_s": 14289.210333760007,
+      "peak_mem_gib": 0.7487540245056152
+    },
+    {
+      "bpc": 1.175691182374292,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 4096,
+      "forward_tokens": 319610880,
+      "batch_size": 8,
+      "wall_clock_s": 757.5057223589974,
+      "forward_tokens_per_s": 421925.3671175963,
+      "scored_chars_per_s": 6592.582541090402,
+      "peak_mem_gib": 0.7487998008728027
+    },
+    {
+      "bpc": 1.1752184195831872,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 6144,
+      "forward_tokens": 479416320,
+      "batch_size": 5,
+      "wall_clock_s": 1203.1268343029951,
+      "forward_tokens_per_s": 398475.29481606086,
+      "scored_chars_per_s": 4150.78348983307,
+      "peak_mem_gib": 0.7175707817077637
+    }
+  ]
+}

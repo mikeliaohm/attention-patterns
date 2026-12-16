@@ -1,0 +1,7 @@
+# Transformer-XL on enwik8: segment 512 plus memory 512, each 6,144-character input processed from empty memory.
+extends: enwik8_full_r6144.yaml
+model:
+  type: transformer_xl
+  segment_len: 512
+  memory_len: 512
+  attention_backend: flex

@@ -1,0 +1,28 @@
+{
+  "run_id": "enwik8_hyb_int_r6144",
+  "dataset": "enwik8",
+  "seed": 42,
+  "device": "cuda",
+  "model_parameters": 37936128,
+  "seq_len": 6144,
+  "hardware": {
+    "device_type": "cuda",
+    "device_name": "NVIDIA RTX PRO 4500 Blackwell",
+    "torch_version": "2.15.0+cu132",
+    "python_version": "3.12.13",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cuda_version": "13.2",
+    "total_memory_gib": 31.85797119140625
+  },
+  "keys_per_query": 1136.84375,
+  "flops_per_char": 310647552.0,
+  "training_flops": 1.017934988043092e+18,
+  "event": "train_end",
+  "steps": 133334,
+  "training_chars": 3276816384,
+  "wall_clock_s": 19305.256405980002,
+  "mean_step_s": 0.14035800717281566,
+  "peak_mem_gib": 3.8460826873779297,
+  "final_train_bpc": 0.9227939810791305,
+  "best_valid_bpc": 1.105841122269875
+}

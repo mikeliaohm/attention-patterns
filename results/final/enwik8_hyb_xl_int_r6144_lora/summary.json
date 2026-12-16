@@ -1,0 +1,29 @@
+{
+  "run_id": "enwik8_hyb_xl_int_r6144_lora",
+  "base_checkpoint": "results/final/enwik8_hyb_xl_int_r6144/best.pt",
+  "model_type": "hybrid_xl",
+  "mode": "lora",
+  "model_overrides": {},
+  "steps": 10000,
+  "trainable_parameters": 589824,
+  "parameters": 38525952,
+  "wall_clock_s": 1757.001723133013,
+  "mean_step_s": 0.13955723076325835,
+  "peak_mem_gib": 2.5926880836486816,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.05000000000000001,
+      "repeat_link": 0.12333333333333335
+    },
+    "valid_lm_bpc": 1.0997681915312245
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 1.0,
+      "repeat_random": 0.9566666666666667,
+      "repeat_link": 0.9666666666666667
+    },
+    "valid_lm_bpc": 1.1360047743589168
+  }
+}

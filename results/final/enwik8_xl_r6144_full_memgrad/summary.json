@@ -1,0 +1,31 @@
+{
+  "run_id": "enwik8_xl_r6144_full_memgrad",
+  "base_checkpoint": "results/final/enwik8_xl_r6144/best.pt",
+  "model_type": "transformer_xl",
+  "mode": "full",
+  "model_overrides": {
+    "memory_grad": true
+  },
+  "steps": 10000,
+  "trainable_parameters": 37936128,
+  "parameters": 37936128,
+  "wall_clock_s": 1816.1791924769932,
+  "mean_step_s": 0.14822438323742398,
+  "peak_mem_gib": 3.754410743713379,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.01,
+      "repeat_link": 0.043333333333333335
+    },
+    "valid_lm_bpc": 1.1196899169491077
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 0.5433333333333333,
+      "repeat_random": 0.5,
+      "repeat_link": 0.5
+    },
+    "valid_lm_bpc": 1.1282603182467565
+  }
+}

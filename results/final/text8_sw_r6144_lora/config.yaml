@@ -1,0 +1,51 @@
+run:
+  seed: 42
+  device: auto
+  precision: bf16
+  results_dir: results/final
+  run_id: text8_sw_r6144_lora
+base_checkpoint: results/final/text8_sw_r6144/best.pt
+lora:
+  rank: 16
+  alpha: 32
+  targets:
+  - qkv
+  - proj
+task:
+  data_dir: data/charlm/text8
+  charset: plain
+  tasks:
+  - qa1
+  - repeat_random
+  n_facts: 2
+  seq_len: 6144
+  pairs: 4
+  min_gap: 16
+train:
+  batch_size: 4
+  grad_accum: 2
+  lr: 0.001
+  weight_decay: 0.0
+  warmup_steps: 200
+  max_steps: 10000
+  grad_clip: 1.0
+  lm_weight: 0.5
+  log_every: 100
+  eval_every: 1000
+eval:
+  split: valid
+  samples: 50
+  shots:
+  - 0
+  distances:
+  - 128
+  - 384
+  - 768
+  - 1536
+  - 3072
+  - 5632
+  layouts:
+  - name: end
+    total_len: 6144
+  lm_chars: 200000
+  lm_stride: 1024

@@ -1,0 +1,37 @@
+run:
+  seed: 42
+  device: auto
+  precision: bf16
+  results_dir: results
+  run_id: enwik8_sw_r6144
+model:
+  type: sliding_window
+  n_layers: 12
+  d_model: 512
+  n_heads: 8
+  d_ff: 2048
+  dropout: 0.1
+  vocab_size: 256
+  tie_embeddings: true
+  max_seq_len: 6144
+  attention_backend: flex
+  attn_dropout: 0.0
+  attn_out_dropout: 0.1
+  window: 513
+train:
+  batch_size: 4
+  lr: 0.0005
+  weight_decay: 0.1
+  warmup_steps: 2000
+  max_steps: 133334
+  grad_clip: 1.0
+  log_every: 100
+  eval_every: 2500
+  ckpt_every: 5000
+  grad_accum: 2
+  eval_batch_size: 4
+data:
+  dir: data/charlm/enwik8
+  seq_len: 6144
+  eval_stride: 1024
+  valid_chars: 1000000

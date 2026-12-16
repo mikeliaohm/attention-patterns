@@ -1,0 +1,29 @@
+{
+  "run_id": "enwik8_swg_r6144_full",
+  "base_checkpoint": "results/final/enwik8_swg_r6144/best.pt",
+  "model_type": "sliding_window_global",
+  "mode": "full",
+  "model_overrides": {},
+  "steps": 10000,
+  "trainable_parameters": 37936128,
+  "parameters": 37936128,
+  "wall_clock_s": 2449.4490076169895,
+  "mean_step_s": 0.20852209317212997,
+  "peak_mem_gib": 4.230290412902832,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.02666666666666667,
+      "repeat_link": 0.06
+    },
+    "valid_lm_bpc": 1.1222738002304191
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 0.38666666666666666,
+      "repeat_random": 0.3333333333333333,
+      "repeat_link": 0.3333333333333333
+    },
+    "valid_lm_bpc": 1.1313987908195198
+  }
+}

@@ -1,0 +1,6 @@
+# Recall fine-tuning on text8, as finetune_recall_enwik8.yaml in text8's alphabet.
+extends: finetune_recall_enwik8.yaml
+task:
+  data_dir: data/charlm/text8
+  charset: plain
+  tasks: [qa1, repeat_random]

@@ -1,0 +1,29 @@
+{
+  "run_id": "enwik8_hyb_int_r6144_full",
+  "base_checkpoint": "results/final/enwik8_hyb_int_r6144/best.pt",
+  "model_type": "hybrid",
+  "mode": "full",
+  "model_overrides": {},
+  "steps": 10000,
+  "trainable_parameters": 37936128,
+  "parameters": 37936128,
+  "wall_clock_s": 1906.0427871520005,
+  "mean_step_s": 0.15875761888164083,
+  "peak_mem_gib": 3.7641334533691406,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.06333333333333334,
+      "repeat_link": 0.15
+    },
+    "valid_lm_bpc": 1.095598406537369
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 1.0,
+      "repeat_random": 0.9666666666666667,
+      "repeat_link": 0.9899999999999999
+    },
+    "valid_lm_bpc": 1.100048889167977
+  }
+}

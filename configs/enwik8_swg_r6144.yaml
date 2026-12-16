@@ -1,0 +1,5 @@
+# Sliding window with a global position every 64th character on enwik8.
+extends: enwik8_sw_r6144.yaml
+model:
+  type: sliding_window_global
+  global_stride: 64

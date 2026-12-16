@@ -1,0 +1,4 @@
+# Same model and recipe as enwik8_full_r6144.yaml on text8.
+extends: enwik8_full_r6144.yaml
+data:
+  dir: data/charlm/text8

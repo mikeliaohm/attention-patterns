@@ -1,0 +1,85 @@
+{
+  "split": "test",
+  "checkpoint": "results/text8_sw_r6144/best.pt",
+  "step": 102500,
+  "rows": [
+    {
+      "bpc": 1.2365196453879368,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 256,
+      "forward_tokens": 19975680,
+      "batch_size": 128,
+      "wall_clock_s": 41.07087851499091,
+      "forward_tokens_per_s": 486370.8964177345,
+      "scored_chars_per_s": 121592.69975628145,
+      "peak_mem_gib": 0.7487154006958008
+    },
+    {
+      "bpc": 1.2003719175683625,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 512,
+      "forward_tokens": 39951360,
+      "batch_size": 64,
+      "wall_clock_s": 82.84916944899305,
+      "forward_tokens_per_s": 482217.99042411003,
+      "scored_chars_per_s": 60277.23673288672,
+      "peak_mem_gib": 0.7487196922302246
+    },
+    {
+      "bpc": 1.1955575849945856,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 1024,
+      "forward_tokens": 79902720,
+      "batch_size": 32,
+      "wall_clock_s": 170.6774257579964,
+      "forward_tokens_per_s": 468150.4870673062,
+      "scored_chars_per_s": 29259.399582700997,
+      "peak_mem_gib": 0.7487349510192871
+    },
+    {
+      "bpc": 1.1953769682654458,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 2048,
+      "forward_tokens": 159805440,
+      "batch_size": 16,
+      "wall_clock_s": 342.671128699003,
+      "forward_tokens_per_s": 466352.21533463534,
+      "scored_chars_per_s": 14573.503810957416,
+      "peak_mem_gib": 0.7487635612487793
+    },
+    {
+      "bpc": 1.1953798895062229,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 4096,
+      "forward_tokens": 319610880,
+      "batch_size": 8,
+      "wall_clock_s": 693.2546390479984,
+      "forward_tokens_per_s": 461029.5582571231,
+      "scored_chars_per_s": 7203.585405296134,
+      "peak_mem_gib": 0.7488265037536621
+    },
+    {
+      "bpc": 1.1953743675718467,
+      "n_chars": 4993919,
+      "seq_len": 6144,
+      "stride": 64,
+      "context": 6144,
+      "forward_tokens": 479416320,
+      "batch_size": 5,
+      "wall_clock_s": 1012.025076580001,
+      "forward_tokens_per_s": 473719.8030903752,
+      "scored_chars_per_s": 4934.580294073601,
+      "peak_mem_gib": 0.7802567481994629
+    }
+  ]
+}

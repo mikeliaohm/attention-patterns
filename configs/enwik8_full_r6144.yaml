@@ -1,0 +1,17 @@
+# Full attention on enwik8 with 6,144-character inputs. The base of all reach-6144 configs.
+extends: enwik8_t12.yaml
+model:
+  max_seq_len: 6144
+  # All reach-6144 models regularise attention the same way. FlexAttention (sliding window) has no dropout on
+  # attention probabilities, so that is off and dropout is applied to the attention block's output instead.
+  attn_dropout: 0.0
+  attn_out_dropout: 0.1
+data:
+  seq_len: 6144
+  eval_stride: 1024       # during training; use scripts/evaluate_lm.py --stride 64 for reported numbers
+train:
+  batch_size: 4           # 24,576 characters per step
+  grad_accum: 2           # 2 x 6144 per pass, fits beside the shared vLLM server; set 1 when it is stopped
+  eval_batch_size: 4
+  max_steps: 133334       # x 24,576 = 3.28B characters, as 200k x 32 x 512 in enwik8_t12.yaml
+  eval_every: 2500        # 53 validation points for the BPC-versus-compute curves

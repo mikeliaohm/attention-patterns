@@ -1,0 +1,16 @@
+{
+  "bpc": 1.1127768397368565,
+  "n_chars": 4999999,
+  "seq_len": 6144,
+  "stride": 64,
+  "context": 6144,
+  "forward_tokens": 479416320,
+  "batch_size": 5,
+  "wall_clock_s": 1129.69862108,
+  "forward_tokens_per_s": 424375.413985789,
+  "scored_chars_per_s": 4425.9583102084025,
+  "peak_mem_gib": 1.2489218711853027,
+  "split": "valid",
+  "checkpoint": "results/text8_xl_r6144/best.pt",
+  "step": 102500
+}

@@ -1,0 +1,5 @@
+# Hybrid window on enwik8: full attention in layers 4, 8 and 12, the sliding window in the other nine.
+extends: enwik8_sw_r6144.yaml
+model:
+  type: hybrid
+  full_layers: [3, 7, 11]

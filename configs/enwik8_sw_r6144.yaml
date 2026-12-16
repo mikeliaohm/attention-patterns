@@ -1,0 +1,6 @@
+# Sliding window (513 positions) on enwik8, reach (513 - 1) x 12 = 6,144.
+extends: enwik8_full_r6144.yaml
+model:
+  type: sliding_window
+  window: 513
+  attention_backend: flex

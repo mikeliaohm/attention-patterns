@@ -1,0 +1,25 @@
+{
+  "run_id": "text8_xl_r6144_lora",
+  "base_checkpoint": "results/final/text8_xl_r6144/best.pt",
+  "model_type": "transformer_xl",
+  "steps": 10000,
+  "trainable_parameters": 589824,
+  "parameters": 38525952,
+  "wall_clock_s": 1596.2288340130035,
+  "mean_step_s": 0.13394968822448342,
+  "peak_mem_gib": 2.5926623344421387,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.02333333333333333
+    },
+    "valid_lm_bpc": 1.17377953337788
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 0.5533333333333333,
+      "repeat_random": 0.49333333333333335
+    },
+    "valid_lm_bpc": 1.1993560908844894
+  }
+}

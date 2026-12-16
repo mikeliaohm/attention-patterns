@@ -1,0 +1,129 @@
+{
+  "architecture": "hybrid_xl",
+  "mode": "forward",
+  "model": {
+    "type": "hybrid_xl",
+    "n_layers": 12,
+    "d_model": 512,
+    "n_heads": 8,
+    "d_ff": 2048,
+    "dropout": 0.1,
+    "vocab_size": 256,
+    "tie_embeddings": true,
+    "max_seq_len": 6144,
+    "attention_backend": "flex",
+    "attn_dropout": 0.0,
+    "attn_out_dropout": 0.1,
+    "segment_len": 512,
+    "memory_len": 512,
+    "full_layers": [
+      3,
+      7,
+      11
+    ]
+  },
+  "device": "cuda",
+  "precision": "torch.bfloat16",
+  "hardware": {
+    "device_type": "cuda",
+    "device_name": "NVIDIA RTX PRO 4500 Blackwell",
+    "torch_version": "2.15.0+cu132",
+    "python_version": "3.12.13",
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "cuda_version": "13.2",
+    "total_memory_gib": 31.85797119140625
+  },
+  "indicative_only": false,
+  "rows": [
+    {
+      "seq_len": 512,
+      "batch_size": 64,
+      "step_s": 0.06487465060199611,
+      "tokens_per_s": 505097.13263861137,
+      "peak_mem_gib": 0.7441635131835938,
+      "keys_per_query": 256.5,
+      "flops_per_char": 81913856.0
+    },
+    {
+      "seq_len": 1024,
+      "batch_size": 32,
+      "step_s": 0.07127032750868238,
+      "tokens_per_s": 459770.5825893405,
+      "peak_mem_gib": 0.744171142578125,
+      "keys_per_query": 512.5,
+      "flops_per_char": 88205312.0
+    },
+    {
+      "seq_len": 2048,
+      "batch_size": 16,
+      "step_s": 0.07309429610322696,
+      "tokens_per_s": 448297.63397302025,
+      "peak_mem_gib": 0.7441883087158203,
+      "keys_per_query": 736.5,
+      "flops_per_char": 93710336.0
+    },
+    {
+      "seq_len": 4096,
+      "batch_size": 8,
+      "step_s": 0.07478017039247789,
+      "tokens_per_s": 438191.031499657,
+      "peak_mem_gib": 0.7442359924316406,
+      "keys_per_query": 1040.5,
+      "flops_per_char": 101181440.0
+    },
+    {
+      "seq_len": 6144,
+      "batch_size": 5,
+      "step_s": 0.07028820859559345,
+      "tokens_per_s": 437057.6603644714,
+      "peak_mem_gib": 0.7101268768310547,
+      "keys_per_query": 1312.5,
+      "flops_per_char": 107866112.0
+    },
+    {
+      "seq_len": 8192,
+      "batch_size": 4,
+      "step_s": 0.07786516120249871,
+      "tokens_per_s": 420830.05408262694,
+      "peak_mem_gib": 0.7444610595703125,
+      "keys_per_query": 1576.5,
+      "flops_per_char": 114354176.0
+    },
+    {
+      "seq_len": 12288,
+      "batch_size": 2,
+      "step_s": 0.05815130759438034,
+      "tokens_per_s": 422621.6230841039,
+      "peak_mem_gib": 0.6118955612182617,
+      "keys_per_query": 2096.5,
+      "flops_per_char": 127133696.0
+    },
+    {
+      "seq_len": 16384,
+      "batch_size": 2,
+      "step_s": 0.0833605254010763,
+      "tokens_per_s": 393087.7335806345,
+      "peak_mem_gib": 0.7462673187255859,
+      "keys_per_query": 2612.5,
+      "flops_per_char": 139814912.0
+    },
+    {
+      "seq_len": 24576,
+      "batch_size": 1,
+      "step_s": 0.06437622190569528,
+      "tokens_per_s": 381755.86066547025,
+      "peak_mem_gib": 0.612116813659668,
+      "keys_per_query": 3640.5,
+      "flops_per_char": 165079040.0
+    },
+    {
+      "seq_len": 32768,
+      "batch_size": 1,
+      "step_s": 0.09413416449388023,
+      "tokens_per_s": 348098.9094254965,
+      "peak_mem_gib": 0.7494516372680664,
+      "keys_per_query": 4666.5,
+      "flops_per_char": 190294016.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Recall fine-tuning on enwik8, LoRA by default, run by scripts/finetune_recall.py. Set base_checkpoint and run.run_id on the command line.
+run:
+  seed: 42
+  device: auto
+  precision: bf16
+  results_dir: results/final
+base_checkpoint: null       # e.g. results/final/enwik8_full_r6144/best.pt
+finetune:
+  mode: lora                # lora (adapter.pt, base frozen) | full (every weight trained, finetuned.pt; use train.lr 1e-4)
+model: {}                   # overrides of the base model config, e.g. memory_grad: true (Transformer-XL control) or
+                            # global_attention: true (sliding window: the query bytes attend to the whole input)
+lora:
+  rank: 16
+  alpha: 32
+  targets: [qkv, proj]      # attention projections of every block; 589,824 trainable parameters at d_model 512
+task:
+  data_dir: data/charlm/enwik8
+  charset: bytes            # bytes | plain (lowercase letters and spaces, for text8)
+  tasks: [qa1, repeat_random, repeat_link]
+  n_facts: 2
+  seq_len: 6144             # model input; every training input is this long
+  pairs: 4                  # needles with their queries per input, each with its own task and distance
+  min_gap: 16               # text between a needle and its query: log-uniform from here to the whole input
+train:
+  batch_size: 4
+  grad_accum: 2             # 2 x 6144 per pass, as in the reach-6144 training configs
+  lr: 1.0e-3
+  weight_decay: 0.0
+  warmup_steps: 200
+  max_steps: 10000
+  grad_clip: 1.0
+  lm_weight: 0.5            # loss = answer cross-entropy + lm_weight x language-model loss on every position
+  log_every: 100
+  eval_every: 1000          # recall on the cells below and validation BPC; also at step 0 and at the end
+eval:
+  split: valid
+  samples: 50
+  shots: [0]
+  distances: [128, 384, 768, 1536, 3072, 5632]
+  layouts:
+    - {name: end, total_len: 6144}
+  lm_chars: 200000          # validation BPC with the adapter on the first 200k characters, stride 1024
+  lm_stride: 1024

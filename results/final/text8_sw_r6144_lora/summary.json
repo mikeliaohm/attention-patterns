@@ -1,0 +1,25 @@
+{
+  "run_id": "text8_sw_r6144_lora",
+  "base_checkpoint": "results/final/text8_sw_r6144/best.pt",
+  "model_type": "sliding_window",
+  "steps": 10000,
+  "trainable_parameters": 589824,
+  "parameters": 38525952,
+  "wall_clock_s": 1474.9300257590075,
+  "mean_step_s": 0.1257308809598678,
+  "peak_mem_gib": 2.5925936698913574,
+  "before": {
+    "mean_em": {
+      "qa1": 0.0,
+      "repeat_random": 0.03333333333333333
+    },
+    "valid_lm_bpc": 1.1822452875173863
+  },
+  "after": {
+    "mean_em": {
+      "qa1": 0.39666666666666667,
+      "repeat_random": 0.3333333333333333
+    },
+    "valid_lm_bpc": 1.2033024597410766
+  }
+}

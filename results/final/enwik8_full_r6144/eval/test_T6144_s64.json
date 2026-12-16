@@ -1,0 +1,16 @@
+{
+  "bpc": 1.0754904432436168,
+  "n_chars": 4999999,
+  "seq_len": 6144,
+  "stride": 64,
+  "context": 6144,
+  "forward_tokens": 479416320,
+  "batch_size": 5,
+  "wall_clock_s": 1198.4619890870526,
+  "forward_tokens_per_s": 400026.30401753745,
+  "scored_chars_per_s": 4172.0130012707605,
+  "peak_mem_gib": 0.7146410942077637,
+  "split": "test",
+  "checkpoint": "results/enwik8_full_r6144/best.pt",
+  "step": 112500
+}

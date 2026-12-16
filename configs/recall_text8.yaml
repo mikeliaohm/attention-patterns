@@ -1,0 +1,6 @@
+# Recall benchmark on text8, as recall_enwik8.yaml in text8's alphabet (lowercase letters and spaces).
+extends: recall_enwik8.yaml
+name: text8_v1
+data_dir: data/charlm/text8
+charset: plain
+tasks: [qa1, repeat_random]

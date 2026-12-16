@@ -1,0 +1,5 @@
+# Hybrid XL on enwik8: full attention in layers 4, 8 and 12, Transformer-XL attention in the other nine.
+extends: enwik8_xl_r6144.yaml
+model:
+  type: hybrid_xl
+  full_layers: [3, 7, 11]

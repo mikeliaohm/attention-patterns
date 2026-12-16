@@ -1,0 +1,56 @@
+run:
+  seed: 42
+  device: auto
+  precision: bf16
+  results_dir: results/final
+  run_id: enwik8_xl_r6144_full_memgrad
+base_checkpoint: results/final/enwik8_xl_r6144/best.pt
+finetune:
+  mode: full
+model:
+  memory_grad: true
+lora:
+  rank: 16
+  alpha: 32
+  targets:
+  - qkv
+  - proj
+task:
+  data_dir: data/charlm/enwik8
+  charset: bytes
+  tasks:
+  - qa1
+  - repeat_random
+  - repeat_link
+  n_facts: 2
+  seq_len: 6144
+  pairs: 4
+  min_gap: 16
+train:
+  batch_size: 4
+  grad_accum: 2
+  lr: 0.0001
+  weight_decay: 0.0
+  warmup_steps: 200
+  max_steps: 10000
+  grad_clip: 1.0
+  lm_weight: 0.5
+  log_every: 100
+  eval_every: 1000
+eval:
+  split: valid
+  samples: 50
+  shots:
+  - 0
+  distances:
+  - 128
+  - 384
+  - 768
+  - 1536
+  - 3072
+  - 5632
+  layouts:
+  - name: end
+    total_len: 6144
+  lm_chars: 200000
+  lm_stride: 1024
